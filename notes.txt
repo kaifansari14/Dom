@@ -1,0 +1,45 @@
+what is DOM
+Doucment Object Model
+
+the dom is a tree-like structure created by the browser from your HTML.
+
+DOCTYPE: HTML
+HTML 
+----head 
+- ----- meta
+- ----- link
+- ----- title 
+----body 
+-  ------ p
+-    ------ strong 
+-        ---- TEXT : Hello World!
+-   ---- div 
+-    ----- img
+
+It allowes JavaScript to read, modify, add, delete, changes to HTML & CSS
+
+=> HTML = structure
+=> CSS = Style
+=> DOM = Bridge between HTML & JavaScript
+// Which add's functionality to your web site 
+
+
+
+
+
+
+
+
+
+
+// Open your browser and open console of it 
+using F12 or inspect 
+
+and type
+console.log(doucment)
+
+// DOM methods 
+1. getElementByid()
+2. 
+3.
+4.
